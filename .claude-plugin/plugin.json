@@ -1,0 +1,12 @@
+{
+  "name": "text-to-speech-toolkit",
+  "version": "1.0.0",
+  "description": "Skills for preprocessing text for TTS engines — SSML conversion, ElevenLabs markup, TTS safety review, and manual prosody addition. Non-destructive by default: edits are written to an edited/ folder alongside an unchanged original/ copy.",
+  "author": {
+    "name": "Daniel Rosehill",
+    "url": "https://github.com/danielrosehill"
+  },
+  "repository": "https://github.com/danielrosehill/Claude-Text-To-Speech-Toolkit-Plugin",
+  "license": "MIT",
+  "keywords": ["tts", "text-to-speech", "ssml", "elevenlabs", "prosody", "voice"]
+}
