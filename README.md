@@ -34,6 +34,11 @@ ${CLAUDE_USER_DATA:-${XDG_DATA_HOME:-$HOME/.local/share}/claude-plugins}/text-to
 
 Source scripts and edited outputs stay where the user keeps them — the plugin only writes adjacent `original/` and `edited/` folders next to the source.
 
+## Complementary plugins
+
+- [`local-tts`](https://github.com/danielrosehill/Local-TTS-Plugin): Local text-to-speech: Kokoro, NeuTTS Air, Chatterbox
+- [`tts-tools`](https://github.com/danielrosehill/TTS-Tools): TTS listening pages: compare clips side by side, save picks
+
 ## License
 
 MIT — see [LICENSE](LICENSE).

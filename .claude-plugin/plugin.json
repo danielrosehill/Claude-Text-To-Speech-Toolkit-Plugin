@@ -1,6 +1,6 @@
 {
   "name": "text-to-speech-toolkit",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Skills for preprocessing text for TTS engines — SSML conversion, ElevenLabs markup, TTS safety review, and manual prosody addition. Non-destructive by default: edits are written to an edited/ folder alongside an unchanged original/ copy.",
   "author": {
     "name": "Daniel Rosehill",
